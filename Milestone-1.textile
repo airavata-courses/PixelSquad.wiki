@@ -1,4 +1,5 @@
-Project Overview
+**Project Overview**
+
 Pixel provides a user interface to upload photos to distributed storage servers. It also enables user to extract additional picture information using metadata-extractor which is a Java library for reading metadata from media files(https://github.com/drewnoakes/metadata-extractor). The application also enables browsing the photos organized into categories and metadata searches. PixelSquad utilizes the capacities of distributed systems architecture along with Micro-services and Cloud-Native Architecture principles. The end system developed in three incremental milestones will be highly available and highly scalable, and the architecture will be demonstrably evolvable over time. This project is proposed to use Security (Custos Website, Custos Paper) and Data Management components from the Apache Airavata ecosystem and support accessible storage systems such as https://kb.iu.edu/d/aczn#research, https://uits.iu.edu/google, and https://uits.iu.edu/onedrive using Apache Airavata Managed File Transfer services ( MFT Paper ).
 
 
