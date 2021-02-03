@@ -1,4 +1,4 @@
-# **Welcome to the PingIntelligence wiki!**
+# **Welcome to the PixelSquad wiki!**
 
 Please find our milestones deliverables as follows-
 
