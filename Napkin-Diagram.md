@@ -1,0 +1,1 @@
+Here our napkin diagram goes..
