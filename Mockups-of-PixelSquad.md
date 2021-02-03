@@ -2,4 +2,4 @@ Our mockups include visual design of the the core and advance functionalities of
 
 Our landing page is simple that describes that you can start by uploading your image. Uploading image option ensures that user logged in to our portal or not and displays the login page accordingly, that provides registration to our site or login with third party tools like facebook, github and so on.
 
-![](wiki_images/img1.png)
+![](PixelSquad/wiki_images/img1.png)
