@@ -1,8 +1,8 @@
-**Wiki of PixelSquad**
+# **Wiki of PixelSquad**
 
-Getting started with PixelSquad
+# Getting started with PixelSquad
 
 
-*[Napkin Diagram]()
-*[Flow Charts]()
-*[Mockups](https://github.com/airavata-courses/PixelSquad/wiki/Mockups)
+*[**Napkin Diagram**](https://github.com/airavata-courses/PixelSquad/wiki/Napkin-Diagram)
+*[**Flow Charts**](https://github.com/airavata-courses/PixelSquad/wiki/Flow-Charts)
+*[**Mockups**](https://github.com/airavata-courses/PixelSquad/wiki/Mockups)
