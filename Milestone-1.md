@@ -10,7 +10,7 @@
 
 
 
-
+**# Mockups**
 
 Our mockups include visual design of the the core and advance functionalities of PixelSquad. This will help you to understand about our application at a high level. It also helps you to familiarize what a user can accomplish by exploring PixelSquad, which majorly includes album creation, single or multiple photos uploading, single or multiple selection, saving the snaps to a cloud location, searching based on tags and many more. 
 
