@@ -5,7 +5,7 @@ Pixel provides a user interface to upload photos to distributed storage servers.
 
 <h1>Napkin Diagram</h1>
 
-
+!https://github.com/airavata-courses/PixelSquad/blob/master/wiki_images/Napkin_Diagram.PNG!
 
 
 <h1>Flow Charts</h1>
