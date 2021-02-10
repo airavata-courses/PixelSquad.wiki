@@ -11,17 +11,17 @@ Pixel provides a user interface to upload photos to distributed storage servers.
 
 Our mockups include visual design of the the core and advance functionalities of PixelSquad. This will help you to understand about our application at a high level. It also helps you to familiarize what a user can accomplish by exploring PixelSquad, which majorly includes album creation, single or multiple photos uploading, single or multiple selection, saving the snaps to a cloud location, searching based on tags and many more. 
 
-<h2>Landing Page</h2>
+<h3>Landing Page</h3>
 !https://github.com/airavata-courses/PixelSquad/blob/master/wiki_images/landing_page.PNG!
-Home Page
+<h3>Home Page</h3>
 !https://github.com/airavata-courses/PixelSquad/blob/master/wiki_images/home_page.PNG!
-Upload option
+<h3>Upload option</h3>
 !https://github.com/airavata-courses/PixelSquad/blob/master/wiki_images/upload_image.PNG!
-Locate your image
+<h3>Locate your image</h3>
 !https://github.com/airavata-courses/PixelSquad/blob/master/wiki_images/locate_image.PNG!
-Album level options
+<h3>Album level options</h3>
 !https://github.com/airavata-courses/PixelSquad/blob/master/wiki_images/album_options.PNG!
-Photo level options
+<h3>Photo level options</h3>
 !https://github.com/airavata-courses/PixelSquad/blob/master/wiki_images/photo_level_options.PNG!
-Select multiple images
+<h3>Select multiple images</h3>
 !https://github.com/airavata-courses/PixelSquad/blob/master/wiki_images/selected_multiple_images.PNG!
