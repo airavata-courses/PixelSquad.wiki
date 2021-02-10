@@ -7,13 +7,6 @@ Pixel provides a user interface to upload photos to distributed storage servers.
 
 !https://github.com/airavata-courses/PixelSquad/blob/master/wiki_images/Napkin_Diagram.PNG!
 
-
-<h1>Flow Charts</h1>
-
-
-
-
-
 <h1>Mockups</h1>
 
 Our mockups include visual design of the the core and advance functionalities of PixelSquad. This will help you to understand about our application at a high level. It also helps you to familiarize what a user can accomplish by exploring PixelSquad, which majorly includes album creation, single or multiple photos uploading, single or multiple selection, saving the snaps to a cloud location, searching based on tags and many more. 
